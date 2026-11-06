@@ -1,0 +1,9 @@
+{
+  "passed": 34,
+  "failed": 0,
+  "mockStudents": 30,
+  "maxParallel": 4,
+  "realUpstageCalled": false,
+  "upstreamContract": "local HTTP stub only",
+  "finishedAt": "2026-11-06T02:18:52.158Z"
+}

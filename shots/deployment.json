@@ -1,0 +1,31 @@
+{
+  "url": "https://sudogh.alluser.kr",
+  "version": "7dd4f253-7740-45d6-aa80-2252d3f4a5ea",
+  "checks": [
+    {
+      "file": "slides.js",
+      "status": 200,
+      "matchesDist": true
+    },
+    {
+      "file": "deck.js",
+      "status": 200,
+      "matchesDist": true
+    },
+    {
+      "file": "style.css",
+      "status": 200,
+      "matchesDist": true
+    },
+    {
+      "file": "assets/motion/llm.js",
+      "status": 200,
+      "matchesDist": true
+    },
+    {
+      "file": "assets/img/live-class-qr.svg",
+      "status": 200,
+      "matchesDist": true
+    }
+  ]
+}

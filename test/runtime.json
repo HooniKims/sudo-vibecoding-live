@@ -1,0 +1,1 @@
+{"serverTestRuntime":"Node v22.23.4","command":"npx -y node@22 test/run.mjs","externalRuntimeDependencies":0,"dockerDaemonTested":false,"browserHarnessRuntime":"Node v26.8.2","browser":"Google Chrome headless via CDP"}

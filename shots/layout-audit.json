@@ -1,0 +1,435 @@
+{
+  "issues": 0,
+  "audits": [
+    {
+      "name": "student_820x1180_entry",
+      "width": 820,
+      "height": 1180,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_820x1180_printing",
+      "width": 820,
+      "height": 1180,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_820x1180_ready",
+      "width": 820,
+      "height": 1180,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/b788f344e3a379b81612c90ac6d277bb"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_820x1180_fullscreen_v2",
+      "width": 820,
+      "height": 1180,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/253d60427a6fa00e98a20a48e1010ed2"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_1180x820_entry",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_1180x820_printing",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_1180x820_ready",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/1d950dd038b8fa48a55edf248ff7f03f"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_1180x820_fullscreen_v2",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/b98137489ccac0da434b775a58e34f14"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_390x844_entry",
+      "width": 390,
+      "height": 844,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_390x844_printing",
+      "width": 390,
+      "height": 844,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_390x844_ready",
+      "width": 390,
+      "height": 844,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/a94fea6e777256ac06239968adde8f7a"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "student_390x844_fullscreen_v2",
+      "width": 390,
+      "height": 844,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/a1ef006c7fa4c2b4daed7ed986be1964"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "teacher_login_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "teacher_board_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/a1ef006c7fa4c2b4daed7ed986be1964"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/a94fea6e777256ac06239968adde8f7a"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/b98137489ccac0da434b775a58e34f14"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/1d950dd038b8fa48a55edf248ff7f03f"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/253d60427a6fa00e98a20a48e1010ed2"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/b788f344e3a379b81612c90ac6d277bb"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/8187b0ea42b8887d37a238c8c59ae229"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/976b19a1d14fffd6c057f5df7ff5dca1"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/988c266b27c6e6ee554aa7f4fa48f5f3"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/7bf5c3c2ce679f17a42dae18c728b1d8"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/f2a865869f6f66ee69873594c6af2410"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "teacher_failed_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "teacher_curated_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/8187b0ea42b8887d37a238c8c59ae229"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/976b19a1d14fffd6c057f5df7ff5dca1"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/988c266b27c6e6ee554aa7f4fa48f5f3"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/7bf5c3c2ce679f17a42dae18c728b1d8"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/f2a865869f6f66ee69873594c6af2410"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": null
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "gallery_grid_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/f2a865869f6f66ee69873594c6af2410"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/7bf5c3c2ce679f17a42dae18c728b1d8"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/988c266b27c6e6ee554aa7f4fa48f5f3"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/976b19a1d14fffd6c057f5df7ff5dca1"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/8187b0ea42b8887d37a238c8c59ae229"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "gallery_focus_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/f2a865869f6f66ee69873594c6af2410"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/7bf5c3c2ce679f17a42dae18c728b1d8"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/988c266b27c6e6ee554aa7f4fa48f5f3"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/976b19a1d14fffd6c057f5df7ff5dca1"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/8187b0ea42b8887d37a238c8c59ae229"
+        },
+        {
+          "sandbox": "allow-scripts allow-forms allow-modals",
+          "url": "/app/f2a865869f6f66ee69873594c6af2410"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "name": "qr_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "smallTouchTargets": [],
+      "frames": [],
+      "exceptions": []
+    }
+  ],
+  "flow": [
+    {
+      "viewport": 820,
+      "step": "create",
+      "joined": true,
+      "complete": true,
+      "items": 1
+    },
+    {
+      "viewport": 820,
+      "step": "revision",
+      "version2": true
+    },
+    {
+      "viewport": 1180,
+      "step": "create",
+      "joined": true,
+      "complete": true,
+      "items": 1
+    },
+    {
+      "viewport": 1180,
+      "step": "revision",
+      "version2": true
+    },
+    {
+      "viewport": 390,
+      "step": "create",
+      "joined": true,
+      "complete": true,
+      "items": 1
+    },
+    {
+      "viewport": 390,
+      "step": "revision",
+      "version2": true
+    },
+    {
+      "step": "teacher-browser-login",
+      "opened": true
+    },
+    {
+      "step": "gallery-keyboard",
+      "changed": true
+    },
+    {
+      "step": "offline-qr",
+      "svg": true
+    }
+  ]
+}

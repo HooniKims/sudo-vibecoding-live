@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "pointerLinkNewTab": true,
+      "slideStayed47": true,
+      "keyboardSlideStayed47": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "pointerLinkNewTab": true,
+      "slideStayed47": true,
+      "keyboardSlideStayed47": true
+    }
+  ]
+}

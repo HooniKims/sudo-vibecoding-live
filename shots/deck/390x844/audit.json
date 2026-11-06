@@ -1,0 +1,4328 @@
+{
+  "width": 390,
+  "height": 844,
+  "mobile": true,
+  "errors": [],
+  "results": [
+    {
+      "page": 1,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.",
+          "text": "VIBE CODING✦VIBE CODING✦VIBE CODING✦VIBE CODING✦VIBE CODING✦VIBE CODIN",
+          "rect": {
+            "x": -9,
+            "y": 994,
+            "w": 4660.9,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": -9,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": 1871.4,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2263.1,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": 2341.5,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2733.2,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": 2811.6,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3203.3,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": 3281.7,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3673.4,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": 3751.8,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 4143.5,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "VIBE CODING",
+          "rect": {
+            "x": 4221.9,
+            "y": 994,
+            "w": 351.7,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 4613.6,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.",
+          "text": "STAGE 01✦STAGE 01✦STAGE 01✦STAGE 01✦STAGE 01✦STAGE 01✦STAGE 01✦STAGE 0",
+          "rect": {
+            "x": -3.5,
+            "y": 994,
+            "w": 3630.3,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 01",
+          "rect": {
+            "x": -3.5,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 01",
+          "rect": {
+            "x": 1831.7,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2120.3,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 01",
+          "rect": {
+            "x": 2198.7,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2487.3,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 01",
+          "rect": {
+            "x": 2565.7,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2854.3,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 01",
+          "rect": {
+            "x": 2932.8,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3221.4,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 01",
+          "rect": {
+            "x": 3299.8,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3588.4,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 6,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 7,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 8,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 8,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 8,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 9,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 10,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 11,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 11,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 12,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 13,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 13,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 13,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 14,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.fx-ink",
+          "text": "",
+          "rect": {
+            "x": 1220,
+            "y": -250,
+            "w": 1050,
+            "h": 1050
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 15,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 15,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 15,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 16,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 17,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 18,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 19,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 20,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 21,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 21,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 21,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 22,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 22,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 23,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 24,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 25,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 26,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 27,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 28,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 29,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 30,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 31,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.",
+          "text": "STAGE 02✦STAGE 02✦STAGE 02✦STAGE 02✦STAGE 02✦STAGE 02✦STAGE 02✦STAGE 0",
+          "rect": {
+            "x": -5.8,
+            "y": 994,
+            "w": 3630.3,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 02",
+          "rect": {
+            "x": -5.8,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 02",
+          "rect": {
+            "x": 1829.3,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2117.9,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 02",
+          "rect": {
+            "x": 2196.4,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2485,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 02",
+          "rect": {
+            "x": 2563.4,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2852,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 02",
+          "rect": {
+            "x": 2930.4,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3219,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 02",
+          "rect": {
+            "x": 3297.5,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3586.1,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 32,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 33,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 34,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 34,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 35,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 36,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 37,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 38,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 39,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 40,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 174.7,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 174.7,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 389.3,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 389.3,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 593.1,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 593.1,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 793.3,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 793.3,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 989.8,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 989.8,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 1260.7,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 1260.7,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 2.1,
+            "y": 101.9,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 2.1,
+            "y": 101.9,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 2.1,
+            "y": 101.9,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 2.1,
+            "y": 101.9,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 2.1,
+            "y": 101.9,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 2.1,
+            "y": 101.9,
+            "w": 1917.9,
+            "h": 1080
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 41,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 42,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": -261.6,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": -261.6,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": -141.7,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": -141.7,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 43,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "g.",
+          "text": "",
+          "rect": {
+            "x": 913.1,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        },
+        {
+          "element": "image.",
+          "text": "",
+          "rect": {
+            "x": 913.1,
+            "y": 0,
+            "w": 1917.9,
+            "h": 1080
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 44,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 45,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 45,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 45,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 46,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 47,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 48,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 49,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 50,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 51,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 52,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 53,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 53,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 54,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 55,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 56,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.",
+          "text": "STAGE 03✦STAGE 03✦STAGE 03✦STAGE 03✦STAGE 03✦STAGE 03✦STAGE 03✦STAGE 0",
+          "rect": {
+            "x": -4.7,
+            "y": 994,
+            "w": 3630.3,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 03",
+          "rect": {
+            "x": -4.7,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 03",
+          "rect": {
+            "x": 1830.5,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2119.1,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 03",
+          "rect": {
+            "x": 2197.5,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2486.1,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 03",
+          "rect": {
+            "x": 2564.6,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 2853.2,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 03",
+          "rect": {
+            "x": 2931.6,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3220.2,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        },
+        {
+          "element": "span.",
+          "text": "STAGE 03",
+          "rect": {
+            "x": 3298.6,
+            "y": 994,
+            "w": 248.6,
+            "h": 52
+          }
+        },
+        {
+          "element": "b.",
+          "text": "✦",
+          "rect": {
+            "x": 3587.2,
+            "y": 994,
+            "w": 38.4,
+            "h": 52
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 57,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 57,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 58,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 58,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 58,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 59,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 59,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 60,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 60,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 61,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 61,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 62,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 62,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 62,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 63,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 63,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 63,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 64,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 64,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 64,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 65,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.lm-ribbon",
+          "text": "대화 1대화 2대화 3세 줄로만대화 5대화 6대화 7대화 8대화 9대화 10대화 11대화 12대화 13대화 14대화 15",
+          "rect": {
+            "x": -350,
+            "y": 315.9,
+            "w": 2998.3,
+            "h": 127
+          }
+        },
+        {
+          "element": "span.lm-chip",
+          "text": "대화 1",
+          "rect": {
+            "x": -345,
+            "y": 320.9,
+            "w": 176.6,
+            "h": 117
+          }
+        },
+        {
+          "element": "span.lm-chip",
+          "text": "대화 2",
+          "rect": {
+            "x": -158.4,
+            "y": 320.9,
+            "w": 176.6,
+            "h": 117
+          }
+        },
+        {
+          "element": "span.lm-chip",
+          "text": "대화 12",
+          "rect": {
+            "x": 1805.6,
+            "y": 320.9,
+            "w": 201.9,
+            "h": 117
+          }
+        },
+        {
+          "element": "span.lm-chip",
+          "text": "대화 13",
+          "rect": {
+            "x": 2017.5,
+            "y": 320.9,
+            "w": 201.9,
+            "h": 117
+          }
+        },
+        {
+          "element": "span.lm-chip",
+          "text": "대화 14",
+          "rect": {
+            "x": 2229.4,
+            "y": 320.9,
+            "w": 201.9,
+            "h": 117
+          }
+        },
+        {
+          "element": "span.lm-chip",
+          "text": "대화 15",
+          "rect": {
+            "x": 2441.4,
+            "y": 320.9,
+            "w": 201.9,
+            "h": 117
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 65,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 65,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 66,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 66,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 66,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step3"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step4"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step5"
+    },
+    {
+      "page": 67,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step6"
+    },
+    {
+      "page": 68,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 68,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 68,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 69,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 70,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 71,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step3"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step4"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step5"
+    },
+    {
+      "page": 72,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step6"
+    },
+    {
+      "page": 73,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 74,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [
+        {
+          "element": "div.fx-marquee",
+          "text": "MAKE · THINK · CHECK · MAKE · THINK · CHECK",
+          "rect": {
+            "x": -5.4,
+            "y": 827,
+            "w": 3925.7,
+            "h": 188
+          }
+        }
+      ],
+      "state": "base"
+    },
+    {
+      "page": 75,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 76,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 77,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 78,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 78,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 79,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 80,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 80,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 80,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 81,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 81,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 81,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 82,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 83,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 83,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 83,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step2"
+    },
+    {
+      "page": 84,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 85,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 86,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 87,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 88,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 89,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 89,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "step1"
+    },
+    {
+      "page": 90,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 91,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    },
+    {
+      "page": 92,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "scale": 0.203125,
+      "stageFits": true,
+      "overflow": [],
+      "overlaps": [],
+      "clipped": [],
+      "orphans": [],
+      "horizontalScroll": false,
+      "noticeOverlap": false,
+      "ignoredCrops": [],
+      "state": "base"
+    }
+  ]
+}

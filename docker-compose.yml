@@ -1,0 +1,12 @@
+services:
+  classroom:
+    image: node:22-alpine
+    working_dir: /app
+    command: ["node", "server.js"]
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "3210:3210"
+    volumes:
+      - ./:/app:ro
+      - ./data:/data
