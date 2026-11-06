@@ -21,14 +21,14 @@ node server.js
 
 ## NAS 배포 (별도 담당자가 수행)
 
-1. 이 폴더의 `server.js`, `mock-apps.js`, `public/`, `vendor/`, `docker-compose.yml`, `.env.example`을 NAS 프로젝트 폴더에 복사합니다. Dockerfile은 이미지 빌드 방식을 쓸 경우에만 필요합니다. 테스트·캡처·보고서는 실행에 필요하지 않습니다.
+1. 이 폴더의 `server.js`, `mock-apps.js`, `queue-policy.js`, `download.js`, `public/`, `vendor/`, `docker-compose.yml`, `.env.example`을 NAS 프로젝트 폴더에 복사합니다. Dockerfile은 이미지 빌드 방식을 쓸 경우에만 필요합니다. 테스트·캡처·보고서는 실행에 필요하지 않습니다.
 2. `.env.example`을 `.env`로 복사합니다. `TEACHER_PASSWORD`는 비워 두지 마세요(빈 값이면 로그인 차단). `UPSTAGE_API_KEY`, 사용 가능한 `UPSTAGE_MODEL`, `CLASS_CODE`를 채우고 `MOCK=0`, `PUBLIC_URL=https://sudoai.alluser.kr`, `DATA_DIR=/data`로 설정합니다. 키는 이 저장소에 넣지 않습니다.
 3. `data/`를 만들고 Container Manager가 쓸 권한을 부여합니다. 프로젝트 → 생성에서 이 폴더의 `docker-compose.yml`을 선택하고 실행합니다. node:22-alpine을 내려받은 뒤 소스는 읽기 전용 마운트, `./data:/data`는 쓰기 가능한 볼륨으로 연결됩니다. 재시작 정책은 unless-stopped입니다.
 4. DSM 로그인 포털 → 고급 → 역방향 프록시: 원본 `HTTPS sudoai.alluser.kr:443` → 대상 `HTTP 127.0.0.1:3210`. 해당 도메인의 DNS와 인증서를 연결합니다. SSE가 끊기지 않도록 프록시 버퍼링을 끄고 읽기 제한 시간을 충분히 늘립니다. 서버는 heartbeat와 `X-Accel-Buffering: no`를 보냅니다.
 5. DSM이 신뢰할 수 있는 `X-Forwarded-For`를 **덮어쓰도록** 설정한 경우 `TRUST_PROXY=1`을 사용합니다. 기본 0은 소켓 IP를 씁니다. 공유 IP에서도 별명이 다르면 별도 사용량 제한으로 계산합니다.
 6. `/health`, `/teacher`, QR로 실제 태블릿 접속, 제출 → 실행 → 수정 → 별 담기 → `/show`를 점검합니다. 이 작업에서는 NAS 배포와 실제 Upstage 호출을 하지 않았습니다.
 
-[Upstage 공식 API](https://console.upstage.ai/api/chat)의 OpenAI 호환 형식을 사용합니다. POST `{UPSTAGE_BASE_URL}/chat/completions`에 model/messages를 보냅니다. 모델 이름은 환경 변수로 바꿉니다. 오류 시 GET `/models`를 확인하고 상태·모델 ID만 기록합니다. 비밀키·프롬프트·상위 오류 본문을 로그에 기록하지 않습니다. 요청 최대 90초, 진단 최대 10초입니다.
+[Upstage 공식 API](https://console.upstage.ai/api/chat)의 OpenAI 호환 형식을 사용합니다. POST `{UPSTAGE_BASE_URL}/chat/completions`에 model/messages를 보냅니다. 모델 이름은 환경 변수로 바꿉니다. 오류 시 GET `/models`를 확인하고 상태·모델 ID만 기록합니다. 비밀키·프롬프트·상위 오류 본문을 로그에 기록하지 않습니다. 생성·백오프·응답 읽기를 합쳐 최대 120초, 별도 모델 진단 최대 10초입니다.
 
 ## 수업 진행
 
@@ -42,7 +42,7 @@ node server.js
 
 ## 제한과 격리
 
-- 별명+IP당 10분 5회, 프롬프트 300자, 기본 동시 생성 4개, 최대 대기열 200개입니다. 제한에는 수정·실패한 생성도 포함되고 금칙어로 거절한 요청은 포함하지 않습니다.
+- 별명+IP당 10분 5회, 한 학생당 생성·대기 요청 1개, 프롬프트 300자, 기본 동시 생성 4개, 최대 대기열 200개입니다. 제한에는 수정·실패한 생성도 포함되고 금칙어로 거절한 요청은 포함하지 않습니다.
 - 금칙어·전화/주민번호 패턴과 모델 지침은 1차 방어입니다. 모든 우회 표현을 판별하는 분류기는 아니므로 선생님 검토 뒤 전시합니다.
 - `/app/<id>`의 CSP는 `sandbox allow-scripts allow-forms allow-modals; default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:`에 `form-action 'none'; base-uri 'none'`를 더합니다. iframe도 같은 sandbox이며 allow-same-origin은 없습니다. 외부 fetch·리소스·폼 전송과 원래 사이트의 저장소 접근을 차단합니다. CSP의 fetch 제한이 모든 문서 내비게이션까지 막는 것은 아니므로 생성 지침에도 외부 이동을 금지합니다. 생성 HTML은 신뢰하지 않습니다.
 - 완성 앱은 추측하기 어려운 ID로 공개 제공됩니다. 민감한 내용을 넣지 마세요. 공개 갤러리는 큐레이션 작품만 나열하며 미선정 요청·학생 토큰은 보내지 않습니다.
@@ -57,3 +57,51 @@ node test/capture.mjs
 ```
 
 자동 테스트는 임시 디렉터리와 별도 포트를 사용하고 끝나면 지웁니다. 30명 동시 제출, 최대 동시성, 제한·필터·인증, SSE, 큐레이션·숨기기, 재시작, CSP, 수정 소유권을 검사합니다. 실제 Upstage 대신 로컬 HTTP 스텁으로 요청 형식·이전 HTML·모델 진단·큰 출력 거부·키 비노출도 확인합니다. 캡처는 Chrome CDP이며 Playwright를 사용하지 않습니다. 자세한 결과는 `REPORT_codex_live.md`, 레퍼런스는 `DESIGN_REFS.md`에 있습니다.
+
+## v2 · 내 앱 가져가기
+
+완성된 결과 상단과 ‘내가 만든 앱’의 완료 카드마다 링크 복사, 내 폰으로 QR, HTML로 저장하기가 있어요. 공유 주소는 `PUBLIC_URL/app/<id>`입니다. HTTPS의 클립보드 API를 쓰고, 실패하면 선택할 수 있는 주소 입력칸을 보여 줍니다. QR은 기존 vendor 파일로 로컬 생성합니다.
+
+HTML 저장은 같은 출처의 `/app/<id>/download` 링크와 `Content-Disposition: attachment`, UTF-8 filename*을 사용합니다. 파일명은 `별명_앱제목_v번호.html`이며 파일 시스템 금칙문자는 밑줄로 바꿉니다. 링크·QR은 서버 기록이 유지되는 동안 집에서도 사용할 수 있고, 교사가 삭제하거나 비우면 종료됩니다. 이미 저장한 HTML 파일은 남아요.
+
+저장 파일은 외부 리소스·fetch·폼을 제한하는 CSP meta와 allow-same-origin 없는 srcdoc iframe을 함께 포함합니다. [CSP 표준](https://www.w3.org/TR/CSP3/#delivery-html-meta-element)상 sandbox 지시문은 meta에서 지원하지 않으므로 이를 meta에만 넣어 보호된 것처럼 취급하지 않습니다. 원 앱을 격리 iframe 안에서 실행하고 화면 크기에 맞춰 보여 줍니다.
+
+iPad Safari에서는 ‘HTML로 저장하기’ → 다운로드 확인 → 파일 앱의 다운로드 폴더를 이용하세요. 저장 대신 미리보기가 열리면 공유 메뉴의 ‘파일에 저장’을 이용할 수 있습니다. 이 작업에서는 Chrome 태블릿 에뮬레이션의 실제 다운로드·파일 재열기와 **macOS WebKit 엔진의 실제 첨부 다운로드**를 확인했습니다. iPad 기기·시뮬레이터가 없어 iPad Safari의 저장 확인창과 파일 앱 재실행은 직접 검증하지 못했습니다. macOS WebKit 검증을 iPad 실기기 검사로 표기하지 않습니다.
+
+## 몰릴 때 처리 방침
+
+- 최근 완료 10건의 실제 생성 시간 평균을 씁니다. 완료 자료가 없으면 40초입니다. 대기 순번을 `q`라 할 때 기본 예상 대기는 `ceil(q / MAX_PARALLEL) × 평균`이고, 현재 생성 묶음이 진행한 시간을 빼서 갱신합니다. 앞 인원은 생성·재시도 중인 인원과 내 앞의 대기 인원 합계입니다. 대기시간은 **생성 시작까지**의 예상이며 그 뒤 생성 시간이 더해집니다.
+- 학생은 2.5초 폴링과 1초 로컬 카운트로 남은 시간을 봅니다. 생성 중에는 ‘보통 30–50초’, 경과 시간을 표시합니다. 선생님은 평균·현재 대기 인원·마지막 학생 예상 완료 시각을 SSE로 봅니다. 혼잡·재시도로 평균보다 오래 걸릴 수 있습니다.
+- 생성 호출·응답 읽기·자동 재시도 전체의 기본 제한은 **120초**입니다. 429 또는 5xx는 2초, 4초 지수 백오프 후 최대 2회 재시도합니다(첫 호출 포함 최대 3회). 기다리는 동안 ‘잠시 기다리는 중’으로 표시하며 같은 슬롯을 점유합니다. 시간 초과·마지막 실패는 실패 카드와 학생 재시도 버튼으로 이어집니다. 그 외 4xx와 잘못된 HTML은 자동 재시도하지 않습니다.
+- 기본 동시 생성 4개, 별명+IP당 10분 5회, 대기열 200개를 유지합니다. 한 학생의 대기·생성·재시도 요청이 있으면 새 요청과 수정 요청을 409로 차단하고 ‘지금 만드는 앱이 끝나면 다시 보내 줘요’를 안내합니다. 기기 토큰이 달라도 동일 별명+IP의 진행 중 요청은 중복으로 봅니다.
+- 재시작하면 기존 queued는 그대로 처리하고 running/retrying은 queued로 되돌립니다. 중단 전에 이미 처리된 외부 호출은 재시작 후 중복 호출될 수 있어요.
+
+30명 동시 제출, 평균 40초, 재시도 없음의 단순 계획표입니다. 서버 혼잡·모델 한도·실제 생성 길이에 따라 달라집니다.
+
+| MAX_PARALLEL | 첫 학생 생성 시작 | 마지막 학생 생성 시작까지 대기 | 마지막 학생 완료 예상 |
+|---:|---|---|---|
+| 4 (기본) | 즉시 | 약 4분 40초 | 약 5분 20초 |
+| 6 | 즉시 | 약 2분 40초 | 약 3분 20초 |
+| 8 | 즉시 | 약 2분 | 약 2분 40초 |
+
+동시 수를 높이는 것이 Upstage 계정의 한도를 늘리지는 않습니다. [공식 요금](https://www.upstage.ai/pricing/api)과 [계정 rate limits](https://console.upstage.ai/docs/guides/rate-limits)를 확인하세요. 수정은 이전 HTML도 입력으로 보내며, 자동 재시도·수동 재시도는 추가 호출을 만듭니다. 토큰 사용량·남은 크레딧을 확인하고, 혼잡하면 선생님 보드의 ‘요청 받는 중 · 잠시 멈추기’를 눌러 **새 요청만** 잠시 막으세요. 이미 들어온 대기열은 계속 처리합니다. 평균·마지막 예상 완료 시각을 본 뒤 다시 받으면 됩니다.
+
+테스트용 환경 변수 `GENERATION_TIMEOUT_MS`, `RETRY_BASE_MS`, `MOCK_DELAY_MS`, `IGNORE_DOTENV=1`은 테스트가 명시적으로 전달합니다. 운영 .env를 수정할 필요가 없으며 기본 제한을 낮춰 배포하지 마세요.
+
+## v2 · 기록 정리
+
+카드의 삭제는 확인창과 체크 후 그 카드·앱만 지웁니다. 진행 중이면 호출을 취소하고 대기 카드면 큐에서 뺍니다. 다른 버전은 남습니다. 삭제된 원본의 수정 작업이 이미 대기 중이었다면 제출 당시의 HTML 스냅샷으로 계속 처리합니다.
+
+‘수업 기록 비우기’는 경고 확인 체크와 **수업 코드 입력** 후 모든 요청·앱·학생 토큰·사용량 기록을 지웁니다. 생성·대기 작업도 취소하며 완료 응답이 늦게 와도 카드가 되살아나지 않습니다. 받기 켜짐/꺼짐과 서버 설정·선생님 로그인은 유지됩니다. 학생은 기존 토큰이 무효가 되어 코드·별명으로 다시 입장해야 해요. 서버 JSON에서 지워지지만 별도 백업·이미 내려받은 HTML은 삭제되지 않습니다.
+
+## v2 검증 명령
+
+```sh
+node test/run.mjs
+node test/v2-capture.mjs
+node test/offline-check.mjs
+# macOS WebKit 확인 (Swift / WebKit 프레임워크 필요)
+node test/webkit-check.mjs
+```
+
+모두 임시 데이터·MOCK 또는 로컬 API 스텁을 사용하며 실제 .env는 테스트 서버가 읽지 않습니다. NAS 배포 때는 변경 소스와 public 파일을 교체하고 **기존 .env와 data/를 보존**한 뒤 컨테이너를 재시작하세요. 새 모듈 `queue-policy.js`, `download.js`가 빠지면 서버가 시작되지 않습니다. 상세 목록은 `REPORT_codex_live_v2.md`에 있습니다.

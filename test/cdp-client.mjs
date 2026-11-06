@@ -9,7 +9,7 @@ export async function openCDP({width=1920,height=1080,mobile=false}={}){
  const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
  let id=0;const pending=new Map(),errors=[];
  ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const [resolve,reject,timer]=pending.get(m.id);clearTimeout(timer);pending.delete(m.id);m.error?reject(Error(JSON.stringify(m.error))):resolve(m.result);}if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails);};
- const cmd=(method,params={})=>new Promise((resolve,reject)=>{const i=++id,timer=setTimeout(()=>{pending.delete(i);reject(Error('CDP timeout: '+method));},30000);pending.set(i,[resolve,reject,timer]);ws.send(JSON.stringify({id:i,method,params}));});
+ const cmd=(method,params={},sessionId)=>new Promise((resolve,reject)=>{const i=++id,timer=setTimeout(()=>{pending.delete(i);reject(Error('CDP timeout: '+method));},30000);pending.set(i,[resolve,reject,timer]);ws.send(JSON.stringify({id:i,method,params,...(sessionId?{sessionId}:{})}));});
  await cmd('Page.enable');await cmd('Runtime.enable');
  await cmd('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile});
  await cmd('Emulation.setTouchEmulationEnabled',{enabled:mobile,maxTouchPoints:mobile?5:1});

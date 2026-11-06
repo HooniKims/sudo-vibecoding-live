@@ -1,0 +1,12 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "checks": [
+    "saved app JavaScript starts",
+    "saved app card interaction works",
+    "saved app storage access denied",
+    "saved app parent access denied",
+    "saved app external fetch blocked",
+    "saved app remains an opaque srcdoc origin"
+  ]
+}

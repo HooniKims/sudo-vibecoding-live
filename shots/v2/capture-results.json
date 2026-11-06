@@ -1,0 +1,98 @@
+{
+  "issues": 0,
+  "audits": [
+    {
+      "name": "tablet_takeaway_1180x820",
+      "width": 1217,
+      "height": 846,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "tablet_link_fallback_1180x820",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "tablet_app_qr_1180x820",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "tablet_saved_html_1180x820",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "tablet_queue_eta_1180x820",
+      "width": 1180,
+      "height": 820,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "teacher_eta_stats_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "teacher_card_delete_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    },
+    {
+      "name": "teacher_clear_confirm_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "horizontalScroll": false,
+      "overflow": [],
+      "small": [],
+      "dialogFits": true,
+      "exceptions": []
+    }
+  ],
+  "flow": [
+    "result and list share controls",
+    "list clipboard success path",
+    "clipboard failure exposes selectable URL",
+    "app-specific QR modal",
+    "Chrome tablet HTML attachment downloaded: 민트구름_뒤집어 보는 단어 카드_v1.html",
+    "local file wrapper loads with CSP and sandbox",
+    "ETA countdown updates: 대기 7번째 · 앞에 8명 · 약 21초 남았어요 → 대기 7번째 · 앞에 8명 · 약 18초 남았어요",
+    "confirmed card delete through browser",
+    "clear dialog rejects wrong code",
+    "confirmed clear empties dashboard",
+    "cleared student token returns to entry form"
+  ]
+}

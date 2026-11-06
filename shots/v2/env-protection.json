@@ -1,0 +1,6 @@
+{
+  "envExists": true,
+  "bytesUnchanged": true,
+  "mtimeUnchanged": true,
+  "testsUseIgnoreDotenvAndTemporaryData": true
+}

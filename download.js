@@ -1,0 +1,9 @@
+'use strict';
+const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// CSP sandbox is not supported in a meta policy. Use an opaque sandboxed
+// srcdoc iframe for the saved app, plus an inherited resource/form policy.
+const OFFLINE_CSP="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src about:; form-action 'none'; base-uri 'none'";
+function title(html){return [...String(html?.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]||'작은 앱').replace(/<[^>]*>/g,'').replace(/&(?:amp|lt|gt|quot|#39);/g,x=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[x])).replace(/\s+/g,' ').trim()].slice(0,60).join('')||'작은 앱';}
+function filename(r){const clean=s=>[...String(s).toWellFormed().normalize('NFC').replace(/[\x00-\x1f\x7f<>:"/\\|?*]/g,'_').replace(/[. ]+$/g,'')].slice(0,40).join('')||'앱';return `${clean(r.nickname)}_${clean(title(r.html))}_v${r.version}.html`;}
+function offlineHtml(r){return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${escape(OFFLINE_CSP)}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title(r.html))}</title><style>*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f6f0e4}body{display:flex;flex-direction:column}header{font:12px/1.5 system-ui,sans-serif;padding:7px 12px;color:#0f5c5a}iframe{width:100%;flex:1;min-height:0;border:0;background:#fffdf5}</style></head><body><header>수도 메이커 노트 · ${escape(r.nickname)} · v${r.version} · 저장한 앱</header><iframe title="${escape(title(r.html))}" sandbox="allow-scripts allow-forms allow-modals" srcdoc="${escape(r.html)}"></iframe></body></html>`;}
+module.exports={OFFLINE_CSP,title,filename,offlineHtml};
