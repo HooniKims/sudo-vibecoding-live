@@ -1,0 +1,61 @@
+{
+  "section": 6,
+  "realUpstageCalls": 2,
+  "parallel": 2,
+  "maxTokens": 7000,
+  "timeoutMs": 240000,
+  "results": [
+    {
+      "index": 0,
+      "prompt": "시험 D-day 앱. 시험 날짜를 입력하면 남은 일수를 표시해 줘. 기능은 날짜 입력과 계산 두 개만, 200줄 이내로 만들어 줘.",
+      "status": 200,
+      "seconds": 52.92,
+      "usage": {
+        "prompt_tokens": 587,
+        "completion_tokens": 1662,
+        "total_tokens": 2249,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "finishReason": "stop",
+      "lines": 198,
+      "htmlClosed": true,
+      "violations": []
+    },
+    {
+      "index": 1,
+      "prompt": "수행평가 체크리스트. 항목 세 개를 추가하고 완료 체크하는 기능만, 200줄 이내로 만들어 줘.",
+      "status": 200,
+      "seconds": 36.93,
+      "usage": {
+        "prompt_tokens": 576,
+        "completion_tokens": 2165,
+        "total_tokens": 2741,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "finishReason": "stop",
+      "lines": 244,
+      "htmlClosed": true,
+      "violations": []
+    }
+  ],
+  "averageSeconds": 44.925,
+  "envUnchanged": true
+}

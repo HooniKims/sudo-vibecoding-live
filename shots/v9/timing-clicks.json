@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "app": 0,
+      "offline": true,
+      "pass": true,
+      "overflow": false
+    },
+    {
+      "app": 1,
+      "offline": true,
+      "pass": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

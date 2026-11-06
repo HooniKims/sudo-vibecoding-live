@@ -1,0 +1,81 @@
+{
+  "viewports": [
+    {
+      "width": 820,
+      "height": 1180,
+      "total": 16,
+      "visible": 8,
+      "ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "valid": true,
+      "text": true,
+      "audit": {
+        "horizontal": false,
+        "small": [],
+        "overflow": []
+      },
+      "exceptions": []
+    },
+    {
+      "width": 1180,
+      "height": 820,
+      "total": 16,
+      "visible": 8,
+      "ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "valid": true,
+      "text": true,
+      "audit": {
+        "horizontal": false,
+        "small": [],
+        "overflow": []
+      },
+      "exceptions": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "total": 16,
+      "visible": 8,
+      "ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "valid": true,
+      "text": true,
+      "audit": {
+        "horizontal": false,
+        "small": [],
+        "overflow": []
+      },
+      "exceptions": []
+    }
+  ],
+  "queue": {
+    "position": 2,
+    "etaMs": 79996
+  },
+  "actualApiCalls": 0
+}
